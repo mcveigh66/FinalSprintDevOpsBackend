@@ -1,4 +1,4 @@
-package com.airportcentral.entity;
+package com.airportcentral.airportcentralbackend.entity;
 
 import jakarta.persistence.Entity;
 import jakarta.persistence.GeneratedValue;
