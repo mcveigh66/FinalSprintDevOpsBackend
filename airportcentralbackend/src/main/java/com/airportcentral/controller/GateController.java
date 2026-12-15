@@ -1,0 +1,5 @@
+package com.airportcentral.controller;
+
+public class GateController {
+    
+}
